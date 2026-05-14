@@ -1,0 +1,5 @@
+
+# Ignore unfinished feature layers for now
+lib/data/
+lib/domain/
+lib/presentation/
